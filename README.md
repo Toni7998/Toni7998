@@ -1,15 +1,17 @@
 # 👋 Hola, soy Antonio
 
-💻 Apasionado de la **informática** y el **desarrollo web**, siempre con ganas de aprender y mejorar.  
+💻 Con base en SMR y DAW, apunto a DevOps Junior. Entiendo cómo se construye la aplicación y cómo se administran los sistemas, redes y contenedores donde se despliega.
+
 🎯 Mi objetivo es crecer como profesional en el ámbito del desarrollo, creando proyectos útiles y compartiendo conocimientos.  
 
 ---
 
 ## 🚀 Tecnologías y herramientas
-- **Frontend:** HTML5, CSS3, JavaScript  
-- **Backend:** PHP (Laravel), Node.js, Express  
+- **Frontend:** HTML5, CSS3, JavaScript, TypeScript, React  
+- **Backend:** PHP (Laravel, Symfony), Java, Node.js, Express  
 - **Bases de datos:** MySQL, Firebase  
-- **Otros:** Docker, Git, WebSockets, Socket.IO  
+- **Contenedores y control de versiones:** Docker, Git  
+- **Tiempo real:** WebSockets, Socket.IO  
 
 ---
 
@@ -25,7 +27,9 @@
 ---
 
 ## 📫 Cómo contactarme
-- Email: *a.ruiz.tapia04@gmail.com*  
+- **Email:** *a.ruiz.tapia04@gmail.com*  
+- **Web:** [toni7998.github.io](https://toni7998.github.io/)  
+- **LinkedIn:** [antonio-ruiz-tapia](https://www.linkedin.com/in/antonio-ruiz-tapia/)  
 
 ---
 
