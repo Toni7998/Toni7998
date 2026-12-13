@@ -20,9 +20,11 @@
 
 ---
 
-## 🌱 Actualmente
-- Mejorando mis habilidades en **Laravel** y **JavaScript**.  
-- Desarrollando proyectos personales para ampliar mi portfolio.  
+### 🌱 Actualmente
+
+* 🚀 Enfocado en el **desarrollo Full Stack** (con **Laravel** y **TypeScript**) y en **despliegues con Docker**.
+
+* 🛠️ Dándole una vuelta a mis **proyectos personales** para seguir elevando la calidad de mi código y mi portfolio.
 
 ---
 
